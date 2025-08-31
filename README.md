@@ -53,14 +53,14 @@ npm run dev
 ## 📂 Project Structure
 
 /todo-app
-├── /src
-│ ├── components # UI Components
-│ ├── App.jsx # Main App Component
-│ ├── index.css # Styling
-│ └── main.jsx # Entry Point
-├── package.json
-├── vite.config.js
-└── README.md
+ ├── /src
+ │   ├── components   # UI Components
+ │   ├── App.jsx      # Main App Component
+ │   ├── index.css    # Styling
+ │   └── main.jsx     # Entry Point
+ ├── package.json
+ ├── vite.config.js
+ └── README.md
 
 ---
 
